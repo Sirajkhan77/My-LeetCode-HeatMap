@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/0001-two-sum) |
+| [0088-merge-sorted-array](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/0088-merge-sorted-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -56,4 +57,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Sirajkhan77/My-LeetCode-HeatMap/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
